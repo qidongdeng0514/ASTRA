@@ -1,0 +1,39 @@
+MIT License
+
+Copyright (c) 2026 ASTRA contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+ASTRA (Algorithm for Super-Regulatory Elements Through Rank-based Assignment,
+formerly rose-ng) is an independent reimplementation of the ROSE (Rank Ordering
+of Super-Enhancers) workflow.  The original ROSE software (Charles Y. Lin,
+David A. Orlando, Brian J. Abraham; MIT X11 licence) and the two companion
+papers should be cited when using this tool:
+
+  Whyte WA, Orlando DA, Hnisz D, Abraham BJ, Lin CY, Kagey MH, Rahl PB,
+  Lee TI, Young RA. Master transcription factors and mediator establish
+  super-enhancers at key cell identity genes. Cell. 2013;153(2):307-319.
+
+  Loven J, Hoke HA, Lin CY, Lau A, Orlando DA, Vakoc CR, Bradner JE,
+  Lee TI, Young RA. Selective inhibition of tumor oncogenes by disruption
+  of super-enhancers. Cell. 2013;153(2):320-334.
+
+The original ROSE licence text is included in LICENSE.ROSE.txt.

@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+
+# Downloaded/legacy UCSC annotations (use scripts/fetch_refseq.py)
+annotations
+annotations/
+
+# Local outputs and large test data
+results/
+*.bam
+*.bam.bai
+*.cram
+*.crai
